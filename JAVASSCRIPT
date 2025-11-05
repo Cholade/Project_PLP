@@ -1,0 +1,43 @@
+// Responsive Navbar Toggle
+const menuToggle = document.getElementById("mobile-menu");
+const navLinks = document.querySelector(".nav-links");
+
+menuToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+});
+
+// Simple Image Slider
+let slideIndex = 0;
+const slides = document.querySelectorAll(".slide");
+
+function showSlides() {
+    slides.forEach(slide => slide.classList.remove("active"));
+    slideIndex = (slideIndex + 1) % slides.length;
+    slides[slideIndex].classList.add("active");
+}
+if (slides.length > 0) setInterval(showSlides, 3000);
+
+// Form Validation
+const form = document.getElementById("contactForm");
+const msg = document.getElementById("formMsg");
+
+if (form) {
+    form.addEventListener("submit", e => {
+        e.preventDefault();
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const message = document.getElementById("message").value.trim();
+
+        if (!name || !email || !message) {
+            msg.textContent = "⚠️ Please fill all fields!";
+            msg.style.color = "red";
+        } else if (!email.includes("@")) {
+            msg.textContent = "⚠️ Please enter a valid email!";
+            msg.style.color = "red";
+        } else {
+            msg.textContent = "✅ Message sent successfully!";
+            msg.style.color = "green";
+            form.reset();
+        }
+    });
+}
