@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | My Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">MyBrand</h1>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">☰</div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Welcome to My Website</h2>
+            <p>Your one-stop destination for modern web solutions.</p>
+            <button class="btn">Learn More</button>
+        </section>
+
+        <section class="slider">
+            <img src="https://via.placeholder.com/1000x400?text=Slide+1" class="slide active" alt="Slide 1">
+            <img src="https://via.placeholder.com/1000x400?text=Slide+2" class="slide" alt="Slide 2">
+            <img src="https://via.placeholder.com/1000x400?text=Slide+3" class="slide" alt="Slide 3">
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 MyBrand | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
+ℹ️ about.html
+html
+Copy code
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | My Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">MyBrand</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">☰</div>
+        </nav>
+    </header>
+
+    <main class="content">
+        <section class="about">
+            <h2>About Us</h2>
+            <p>We are a creative web design agency passionate about building responsive, user-friendly, and modern websites.</p>
+            <p>Our mission is to empower businesses to thrive online through innovative design and technology.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 MyBrand | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
+✉️ contact.html
+html
+Copy code
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | My Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">MyBrand</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">☰</div>
+        </nav>
+    </header>
+
+    <main class="content">
+        <section class="contact-form">
+            <h2>Contact Us</h2>
+            <form id="contactForm">
+                <label>Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+                
+                <label>Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+                
+                <label>Message</label>
+                <textarea id="message" placeholder="Write your message" required></textarea>
+                
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+            <p id="formMsg"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 MyBrand | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
